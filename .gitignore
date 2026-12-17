@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+*.exe
+*.dll
+*.bin
+*.pdb
+*.user
+*.suo
+packages/
+ProjectSettings.json
+slnx.sqlite
