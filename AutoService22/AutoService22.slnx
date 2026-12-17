@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="AutoService22.Models/AutoService22.Models.csproj" />
-  <Project Path="AutoService22.Repositories/AutoService22.Repositories.csproj" />
-  <Project Path="AutoService22.WinForms/AutoService22.WinForms.csproj" />
-</Solution>
